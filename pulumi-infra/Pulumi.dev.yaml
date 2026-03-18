@@ -1,0 +1,5 @@
+environment:
+  - cloud-access/aws-oidc
+config:
+  wladi-tf-neo-migration:dbPassword:
+    secure: AAABADz/THxCRaKgjK8AIPYDWZlyCoTMedaoIssCuyWkVHLP8k+3JKWbbRl1
