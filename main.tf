@@ -6,14 +6,11 @@ terraform {
       version = "~> 5.0"
     }
   }
-#    backend "remote" {
-#    hostname     = "api.pulumi.com"
-#    organization = "demo"
-#
-#    workspaces {
-#      name = "my-neo-migration_dev"
-#    }
-#  }
+  backend "s3" {
+    bucket = "wladi-s3-state-hcbdg5"
+    key    = "neo-migration-demo/terraform.tfstate"
+    region = "eu-central-1"
+  }
 }
 
 provider "aws" {
