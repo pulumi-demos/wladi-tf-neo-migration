@@ -1,0 +1,2 @@
+environment:
+  - cloud-access/aws-oidc
