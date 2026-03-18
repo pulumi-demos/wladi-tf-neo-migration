@@ -1,0 +1,4 @@
+config:
+  aws:region: us-east-1
+  my-neo-migration:dbPassword:
+    secure: AAABAGXdtY1VABW3MN8fGNGztird19903Fk8+ehfC1xJuYx8VrtnEybXbgIx

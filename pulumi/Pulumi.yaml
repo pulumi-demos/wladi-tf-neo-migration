@@ -1,0 +1,10 @@
+name: my-neo-migration
+description: Pulumi TypeScript migration of Terraform infrastructure
+runtime:
+  name: nodejs
+  options:
+    packagemanager: npm
+config:
+  pulumi:tags:
+    value:
+      pulumi:template: aws-typescript
