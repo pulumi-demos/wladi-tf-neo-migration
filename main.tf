@@ -421,8 +421,13 @@ resource "aws_db_subnet_group" "main" {
 resource "aws_db_instance" "main" {
   identifier     = "${var.project_name}-db"
   engine         = "mysql"
-  engine_version = "8.0"
+  engine_version = "8.4"
   instance_class = "db.t3.micro"
+
+  # MySQL 8.0 reached end of standard support on 2026-07-31.
+  # 8.4 is the next LTS release. This flag is required by AWS when
+  # upgrading across major versions (8.0 → 8.4).
+  allow_major_version_upgrade = true
 
   allocated_storage     = 20
   max_allocated_storage = 50
