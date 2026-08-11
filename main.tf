@@ -421,8 +421,11 @@ resource "aws_db_subnet_group" "main" {
 resource "aws_db_instance" "main" {
   identifier     = "${var.project_name}-db"
   engine         = "mysql"
-  engine_version = "8.0"
+  engine_version = "8.4"
   instance_class = "db.t3.micro"
+
+  # Required to allow the major version upgrade from MySQL 8.0 to 8.4.
+  allow_major_version_upgrade = true
 
   allocated_storage     = 20
   max_allocated_storage = 50
